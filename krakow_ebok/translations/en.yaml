@@ -1,0 +1,10 @@
+configuration:
+  wodociagi_login: {name: e-BOK Wodociągi login, description: Leave empty to disable the water part.}
+  wodociagi_password: {name: e-BOK Wodociągi password}
+  wodociagi_interval_h: {name: Water read every (h)}
+  podatki_login: {name: Krakowski Portal Podatnika login, description: Leave empty to disable the tax part.}
+  podatki_password: {name: Krakowski Portal Podatnika password}
+  podatki_interval_h: {name: Tax read every (h)}
+  base_topic: {name: MQTT base topic}
+  log_level: {name: Log level}
+  mqtt_override: {name: Manual MQTT broker, description: Use only without the Mosquitto broker add-on.}

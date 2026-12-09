@@ -1,0 +1,10 @@
+configuration:
+  wodociagi_login: {name: Login e-BOK Wodociągi, description: Puste = część wodociągów wyłączona.}
+  wodociagi_password: {name: Hasło e-BOK Wodociągi}
+  wodociagi_interval_h: {name: Odczyt wodociągów co (h)}
+  podatki_login: {name: Login Krakowskiego Portalu Podatnika, description: Puste = część podatków wyłączona.}
+  podatki_password: {name: Hasło Krakowskiego Portalu Podatnika}
+  podatki_interval_h: {name: Odczyt podatków co (h)}
+  base_topic: {name: Temat bazowy MQTT}
+  log_level: {name: Poziom logów}
+  mqtt_override: {name: Ręczny broker MQTT, description: Tylko bez dodatku Mosquitto broker.}
